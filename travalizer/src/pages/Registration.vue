@@ -46,7 +46,7 @@
                             </div>
                         </div>
                         <div class="travalizer__form__button">
-                            <router-link class="travalizer__button__registration" to="/signin">Back</router-link>
+                            <router-link class="travalizer__button__registration" to="/">Back</router-link>
                             <button class="travalizer__button__login">Sign Up</button>
                         </div>
                         
